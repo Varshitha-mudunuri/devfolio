@@ -70,3 +70,5 @@ npm run dev
 
 If EmailJS is not configured, the contact form will show a direct email link as a fallback.
 
+
+

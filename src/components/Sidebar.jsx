@@ -1,14 +1,12 @@
 import React from "react";
 import { Box, Drawer, IconButton, Tooltip, Divider } from "@mui/material";
-import {
-  Home,
-  Code,
-  BusinessCenter,
-  Star,
-  Mail,
-  Brightness4,
-  Brightness7,
-} from "@mui/icons-material";
+import HomeIcon from "@mui/icons-material/Home";
+import CodeIcon from "@mui/icons-material/Code";
+import BusinessCenterIcon from "@mui/icons-material/BusinessCenter";
+import StarIcon from "@mui/icons-material/Star";
+import MailIcon from "@mui/icons-material/Mail";
+import Brightness4Icon from "@mui/icons-material/Brightness4";
+import Brightness7Icon from "@mui/icons-material/Brightness7";
 import useMediaQuery from "@mui/material/useMediaQuery";
 import { useTheme } from "@mui/material/styles";
 import AppBar from "@mui/material/AppBar";
@@ -17,11 +15,11 @@ import Toolbar from "@mui/material/Toolbar";
 const drawerWidth = 96;
 
 const sections = [
-  { id: "hero", text: "Home", icon: <Home /> },
-  { id: "skills", text: "Skills", icon: <Code /> },
-  { id: "projects", text: "Projects", icon: <BusinessCenter /> },
-  { id: "certifications", text: "Certifications", icon: <Star /> },
-  { id: "contact", text: "Contact", icon: <Mail /> },
+  { id: "hero", text: "Home", icon: <HomeIcon /> },
+  { id: "skills", text: "Skills", icon: <CodeIcon /> },
+  { id: "projects", text: "Projects", icon: <BusinessCenterIcon /> },
+  { id: "certifications", text: "Certifications", icon: <StarIcon /> },
+  { id: "contact", text: "Contact", icon: <MailIcon /> },
 ];
 
 const Sidebar = ({ toggleTheme, mode }) => {
@@ -90,7 +88,7 @@ const Sidebar = ({ toggleTheme, mode }) => {
             boxShadow: "0 4px 12px rgba(0,0,0,0.1)",
           }}
         >
-          {mode === "dark" ? <Brightness7 /> : <Brightness4 />}
+          {mode === "dark" ? <Brightness7Icon /> : <Brightness4Icon />}
         </IconButton>
       </Tooltip>
     </Box>
@@ -203,7 +201,7 @@ const Sidebar = ({ toggleTheme, mode }) => {
                 },
               }}
             >
-              {mode === "dark" ? <Brightness7 /> : <Brightness4 />}
+              {mode === "dark" ? <Brightness7Icon /> : <Brightness4Icon />}
             </IconButton>
           </Tooltip>
         </Toolbar>

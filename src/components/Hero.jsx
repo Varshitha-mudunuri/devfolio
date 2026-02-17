@@ -7,11 +7,12 @@ import {
   IconButton,
   useTheme,
 } from "@mui/material";
-import { GitHub, LinkedIn } from "@mui/icons-material";
+import GitHubIcon from "@mui/icons-material/GitHub";
+import LinkedInIcon from "@mui/icons-material/LinkedIn";
 import { MdDownload } from "react-icons/md";
 import { LuMessageSquareText } from "react-icons/lu";
-import profileImage from "../assets/Profile_picture.jpg";
-import resumePdf from "../assets/latest_resume.pdf";
+import profileImage from "../assets/profile_Varshi.jpg";
+import resumePdf from "../assets/varshi new resume.pdf";
 import { motion } from "framer-motion";
 
 const Hero = () => {
@@ -66,6 +67,7 @@ const Hero = () => {
             alignItems: "center",
             justifyContent: "center",
             boxShadow: "0 8px 24px rgba(0,0,0,0.12)",
+            overflow: "hidden",
           }}
         >
           <Box
@@ -76,10 +78,12 @@ const Hero = () => {
               width: "100%",
               height: "100%",
               objectFit: "cover",
-              objectPosition: "center top",
+              objectPosition: "center 18%",
               borderRadius: "50%",
               background: theme.palette.background.paper,
               display: "block",
+              transform: "scale(1.14)",
+              transformOrigin: "center 12%",
             }}
           />
         </Box>
@@ -129,7 +133,7 @@ const Hero = () => {
               marginLeft: 8,
             }}
           >
-            Durga Manohar Mallelli
+            Varshitha Mudunuri
           </span>
         </Typography>
         <Typography
@@ -241,7 +245,7 @@ const Hero = () => {
           >
             <IconButton
               component="a"
-              href="https://github.com/DurgaManohar-15"
+              href="https://github.com/Varshitha-mudunuri"
               target="_blank"
               aria-label="github"
               sx={{
@@ -266,7 +270,7 @@ const Hero = () => {
                 },
               }}
             >
-              <GitHub fontSize="large" />
+              <GitHubIcon fontSize="large" />
             </IconButton>
           </motion.div>
           <motion.div
@@ -275,7 +279,7 @@ const Hero = () => {
           >
             <IconButton
               component="a"
-              href="https://www.linkedin.com/in/durga-manohar-mallelli-475ab6253/"
+              href="https://www.linkedin.com/in/varshitha-mudunuri-434549311/"
               target="_blank"
               aria-label="linkedin"
               sx={{
@@ -300,7 +304,7 @@ const Hero = () => {
                 },
               }}
             >
-              <LinkedIn fontSize="large" />
+              <LinkedInIcon fontSize="large" />
             </IconButton>
           </motion.div>
         </Stack>
@@ -330,6 +334,7 @@ const Hero = () => {
             alignItems: "center",
             justifyContent: "center",
             boxShadow: "0 12px 32px rgba(0,0,0,0.12)",
+            overflow: "hidden",
           }}
         >
           <Box
@@ -340,10 +345,12 @@ const Hero = () => {
               width: "100%",
               height: "100%",
               objectFit: "cover",
-              objectPosition: "center top",
+              objectPosition: "center 18%",
               borderRadius: "50%",
               background: theme.palette.background.paper,
               display: "block",
+              transform: "scale(1.14)",
+              transformOrigin: "center 12%",
             }}
           />
         </Box>

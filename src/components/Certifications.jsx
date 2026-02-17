@@ -11,86 +11,64 @@ import {
 import PictureAsPdfIcon from "@mui/icons-material/PictureAsPdf";
 import { motion } from "framer-motion";
 
-// Certificate images
+// Certificate images (from `src/assets/cer`)
+import imgDataAnalytics from "../assets/cer/DataAnalyticsJobSimulation.png";
+import pdfDataAnalytics from "../assets/cer/DataAnalyticsJobSimulation.pdf";
+import imgTechJob from "../assets/cer/TechnologyJobSimulation.png";
+import pdfTechJob from "../assets/cer/TechnologyJobSimulation.pdf";
+import imgHpAi from "../assets/cer/AI for Beginners.png";
+import pdfHpAi from "../assets/cer/AI for Beginners.pdf";
+import imgCs50Python from "../assets/cer/CS50-PYTHON.png";
+import pdfCs50Python from "../assets/cer/CS50-PYTHON.pdf";
+import imgCs50Sql from "../assets/cer/CS50 SQL .png";
+import pdfCs50Sql from "../assets/cer/CS50 SQL .pdf";
+import imgCodsoft from "../assets/cer/Web Development-CODSOFT.png";
+import pdfCodsoft from "../assets/cer/Web Development-CODSOFT.pdf";
 
-import microsoftai from "../assets/certificates/Microsoft_Ai_workshop.png";
-import infosysjava from "../assets/certificates/infosys_java.png";
-import infosysdsa from "../assets/certificates/infosys_dsa.png";
-import hpaibeginners from "../assets/certificates/hp_ai_for_beginners.png";
-import genai from "../assets/certificates/gen_ai_simplylearn.png";
-import deldataanl from "../assets/certificates/deloitte_data_analytics_for_job_stimulation.png";
-import deljob from "../assets/certificates/deloitte_tech_job_stimulation.png";
-
-
-// Certificate PDFs
-
-import microsoftaiPdf from "../assets/certificates/Microsoft_Ai_workshop.pdf";
-import infosysjavaPdf from "../assets/certificates/infosys java.pdf";
-import infosysdsaPdf from "../assets/certificates/infosys DSA.pdf";
-import hpaibeginnerspdf from "../assets/certificates/hp_ai_for_beginners.pdf";
-import genaipdf from "../assets/certificates/generativeAi.pdf";
-import deldataanlpdf from "../assets/certificates/data analysis.pdf";
-import deljobpdf from "../assets/certificates/Deloitte.pdf";
-
-
-// import githubFundamentalsPdf from "../assets/certificates/GitHub fundamentals - Administration basics and product features Part 1 of 2.pdf";
+// (All pulled from `cer` folder above)
 
 const certifications = [
-
   {
-    title: "Microsoft AI workshop",
-    organization: "Microsoft",
-    issue_date: "July 2025",
-    image: microsoftai,
-    file: microsoftaiPdf,
-  },
-  {
-    title:
-      "Infosys -  Programming using Java",
-    organization: "Infosys",
-    issue_date: "July 2025",
-    image: infosysjava,
-    file: infosysjavaPdf,
-  },
-   {
-    title:
-      "Infosys -  DSA using Java",
-    organization: "Infosys",
-    issue_date: "July 2025",
-    image: infosysdsa,
-    file: infosysdsaPdf,
-  },
-     {
-    title:
-      "HP -  AI for Beginners",
-    organization: "HP",
-    issue_date: "June 2025",
-    image: hpaibeginners,
-    file: hpaibeginnerspdf,
-  },
-       {
-    title:
-      "SimplyLearn -  Gen-AI for Beginners",
-    organization: "SimplyLearn",
-    issue_date: "June 2025",
-    image: genai,
-    file: genaipdf,
-  },
-{
-    title:
-      "Deloitte -   Technology	Job	Simulation",
+    title: "Deloitte - Data Analytics Job Simulation",
     organization: "Deloitte",
     issue_date: "June 2025",
-    image: deljob,
-    file: deljobpdf,
+    image: imgDataAnalytics,
+    file: pdfDataAnalytics,
   },
   {
-    title:
-      "Deloitte -    Data	Analytics	Job	Simulation",
+    title: "Deloitte - Technology Job Simulation",
     organization: "Deloitte",
     issue_date: "June 2025",
-    image: deldataanl,
-    file: deldataanlpdf,
+    image: imgTechJob,
+    file: pdfTechJob,
+  },
+  {
+    title: "HP LIFE - AI for Beginners",
+    organization: "HP Foundation",
+    issue_date: "June 2025",
+    image: imgHpAi,
+    file: pdfHpAi,
+  },
+  {
+    title: "CS50 - Introduction to Programming with Python",
+    organization: "Harvard University",
+    issue_date: "June 2024",
+    image: imgCs50Python,
+    file: pdfCs50Python,
+  },
+  {
+    title: "CS50 - Databases with SQL",
+    organization: "Harvard University",
+    issue_date: "June 2025",
+    image: imgCs50Sql,
+    file: pdfCs50Sql,
+  },
+  {
+    title: "CodSoft - Web Development Internship",
+    organization: "CodSoft",
+    issue_date: "March 2025",
+    image: imgCodsoft,
+    file: pdfCodsoft,
   },
 ];
 
@@ -251,16 +229,18 @@ const Certifications = () => {
                 <Box
                   sx={{ mt: 2, alignSelf: { xs: "center", sm: "flex-start" } }}
                 >
-                  <Button
-                    variant="outlined"
-                    color="primary"
-                    href={cert.file}
-                    target="_blank"
-                    startIcon={<PictureAsPdfIcon />}
-                    sx={{ mb: 1, minWidth: 120 }}
-                  >
-                    View PDF
-                  </Button>
+                  {cert.file ? (
+                    <Button
+                      variant="outlined"
+                      color="primary"
+                      href={cert.file}
+                      target="_blank"
+                      startIcon={<PictureAsPdfIcon />}
+                      sx={{ mb: 1, minWidth: 120 }}
+                    >
+                      View PDF
+                    </Button>
+                  ) : null}
                 </Box>
               </Box>
             </Card>

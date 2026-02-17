@@ -13,8 +13,8 @@ import {
   CardActions,
 } from "@mui/material";
 import Carousel from "./Carousel";
-import staysync from "../assets/projects/Stay_Sync.jpg";
 import onlineshoping from "../assets/projects/online_shopping_app.png";
+import seasonGuardImg from "../assets/projects/SeasonGuard.png";
 // import heartDiseaseImg from "../assets/projects/Heart_Disease_Prediction2.png";
 import { FaGithub } from "react-icons/fa";
 import { motion } from "framer-motion";
@@ -22,11 +22,11 @@ import { motion } from "framer-motion";
 const projectsData = [
   {
     id: 1,
-    title: "Stay Sync",
+    title: "SEASON GUARD",
     description:
-      "Developed a full-stack web application, Stay Sync, to streamline hostel and PG search for students. Implemented secure login/signup with MySQL, an intuitive search system for institutions, and categorized hostel listings with detailed views. Built separate dashboards for admins and students, enabling hostel owners to manage listings and students to explore and book accommodations, with integrated email notifications for bookings.",
-    image: staysync,
-    link: "https://github.com/DurgaManohar-15/StaySync",
+      "SeasonGuard is a smart weather monitoring and alert system that provides real-time weather updates, forecasts, and seasonal insights. It helps users stay prepared by tracking temperature, humidity, and rainfall patterns. The system analyzes trends to predict seasonal changes and potential weather risks. Built using modern web technologies, it ensures accurate data visualization and user-friendly interaction.",
+    image: seasonGuardImg,
+    link: "https://github.com/Varshitha-mudunuri/SeasonGuard",
   },
 
   {
